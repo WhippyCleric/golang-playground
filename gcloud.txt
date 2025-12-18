@@ -1,0 +1,1 @@
+gcloud builds submit --region=europe-west9 --tag europe-west9-docker.pkg.dev/august-period-481519-c4/docker-repo/whippyrest-image:v1.0.0
