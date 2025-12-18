@@ -24,7 +24,7 @@ var books = []Book{
 func main() {
 	router := gin.Default()
 	router.GET("/books", getBooks)
-	router.Run("localhost:8080")
+	router.Run(":8080")
 }
 
 func getBooks(c *gin.Context) {
